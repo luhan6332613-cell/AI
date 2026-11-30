@@ -14,10 +14,10 @@ export default function About({ onOpenLightbox }) {
       // Create a mock download trigger
       const element = document.createElement('a');
       const file = new Blob([
-        `林以晨 Yi-Chen Lin - Senior 2D Graphic Designer & Illustrator\nPortfolio Dossier & Press Kit 2025\nTaipei, Taiwan / Available Worldwide\nContact: contact@studiolin.design\n\nExperience: 7+ Years in Brand Identity, Digital Illustration, Editorial Design, and Fine Packaging.`
+        `柯亭 KO-Ting - Senior 2D Graphic Designer & Illustrator\nPortfolio Dossier & Press Kit 2025\nTaipei, Taiwan / Available Worldwide\nContact: contact@studiolin.design\n\nExperience: 7+ Years in Brand Identity, Digital Illustration, Editorial Design, and Fine Packaging.`
       ], { type: 'text/plain' });
       element.href = URL.createObjectURL(file);
-      element.download = 'Yi-Chen-Lin-Design-Portfolio-2025.txt';
+      element.download = 'KO-Ting-Design-Portfolio-2025.txt';
       document.body.appendChild(element);
       element.click();
       document.body.removeChild(element);
@@ -50,10 +50,10 @@ export default function About({ onOpenLightbox }) {
               
               <div
                 className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full p-2 bg-surface-container-lowest/80 backdrop-blur-md shadow-xl flex items-center justify-center cursor-zoom-in"
-                onClick={() => onOpenLightbox && onOpenLightbox(avatarUrl, '林以晨 Yi-Chen Lin')}
+                onClick={() => onOpenLightbox && onOpenLightbox(avatarUrl, '柯亭 KO-Ting')}
               >
                 <img
-                  alt="林以晨 Yi-Chen Lin - Senior 2D Graphic Designer & Illustrator"
+                  alt="柯亭 KO-Ting - Senior 2D Graphic Designer & Illustrator"
                   className="w-full h-full object-cover rounded-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   src={avatarUrl}
                 />
@@ -77,7 +77,7 @@ export default function About({ onOpenLightbox }) {
                 <span className="text-outline-variant font-label-sm text-label-sm">/ 02</span>
               </div>
               <h2 className="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1 font-medium">
-                林以晨 <span className="font-headline-md text-headline-md text-on-surface-variant font-light">Yi-Chen Lin</span>
+                柯亭 <span className="font-headline-md text-headline-md text-on-surface-variant font-light">KO-Ting</span>
               </h2>
               <p className="font-label-md text-label-md text-primary font-medium tracking-wide">
                 Senior 2D Graphic Designer &amp; Illustrator

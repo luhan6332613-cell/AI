@@ -103,7 +103,7 @@ export const projects = [
     tools: ['Adobe Illustrator', 'Adobe InDesign', 'Figma'],
     specs: 'FSC 認證環保卡紙 · 啞光燙古銅 · 浮雕壓紋',
     testimonial: {
-      quote: '品萱對 2D 視覺的敏銳度遠超出一般平面排版。她為我們創造的不僅是一套包裝，更是一種安靜而高雅的生活方式。產品上市三個月內在倫敦專櫃售罄，視覺力功不可沒。',
+      quote: '柯亭對 2D 視覺的敏銳度遠超出一般平面排版。她為我們創造的不僅是一套包裝，更是一種安靜而高雅的生活方式。產品上市三個月內在倫敦專櫃售罄，視覺力功不可沒。',
       author: 'Elena Vance',
       role: 'Bloom & Senses 品牌總監'
     }

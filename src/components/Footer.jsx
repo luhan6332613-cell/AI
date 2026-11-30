@@ -58,7 +58,7 @@ export default function Footer({ lang = 'zh' }) {
         {/* Bottom Row: Copyright, Nav & Scroll to Top */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-space-sm">
           <p className="font-body-sm text-body-sm text-on-surface-variant text-center sm:text-left">
-            © 2025 林品萱 PIN-HSUAN LIN. All rights reserved. Taipei, Taiwan.
+            © 2025 柯亭 KO-Ting. All rights reserved. Taipei, Taiwan.
           </p>
 
           <div className="flex items-center gap-space-md">

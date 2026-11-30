@@ -178,7 +178,7 @@ export default function CaseStudy({ onOpenLightbox, onOpenProject }) {
                     format_quote
                   </span>
                   <p className="font-body-md text-body-md text-on-surface italic leading-relaxed">
-                    「品萱對 2D 視覺的敏銳度遠超出一般平面排版。她為我們創造的不僅是一套包裝，更是一種安靜而高雅的生活方式。產品上市三個月內在倫敦專櫃售罄，視覺力功不可沒。」
+                    「柯亭對 2D 視覺的敏銳度遠超出一般平面排版。她為我們創造的不僅是一套包裝，更是一種安靜而高雅的生活方式。產品上市三個月內在倫敦專櫃售罄，視覺力功不可沒。」
                   </p>
                 </div>
 

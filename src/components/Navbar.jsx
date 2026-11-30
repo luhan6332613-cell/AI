@@ -39,7 +39,7 @@ export default function Navbar({ currentSection, lang, onToggleLang }) {
             />
             <div className="flex flex-col">
               <span className="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-tight font-medium">
-                林品萱 PIN-HSUAN
+                柯亭 KO-Ting
               </span>
               <span className="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-normal">
                 2D Graphic &amp; Visual Design
@@ -81,7 +81,7 @@ export default function Navbar({ currentSection, lang, onToggleLang }) {
           </button>
 
           {/* Profile Status Badge */}
-          <div className="relative flex items-center group cursor-pointer" title="林品萱 - 目前接受專案委託 (Open for freelance)">
+          <div className="relative flex items-center group cursor-pointer" title="柯亭 - 目前接受專案委託 (Open for freelance)">
             <img
               alt="Profile avatar"
               className="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60 transition-transform group-hover:scale-105"

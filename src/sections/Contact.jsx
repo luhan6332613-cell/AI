@@ -514,7 +514,7 @@ export default function Contact() {
                   <div className="p-space-md rounded-lg bg-tertiary-container text-on-tertiary-container flex items-center gap-space-sm animate-fadeIn">
                     <CheckCircle className="w-5 h-5 text-emerald-600 shrink-0" />
                     <span className="font-body-sm text-body-sm font-medium">
-                      感謝您的來信！需求表單已成功送出，林品萱工作室將於 24-48 小時內回覆您。
+                      感謝您的來信！需求表單已成功送出，柯亭工作室將於 24-48 小時內回覆您。
                     </span>
                   </div>
                 )}
