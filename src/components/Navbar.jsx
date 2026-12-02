@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
+import avatarImg from '../assets/377732.jpg';
 
 export default function Navbar({ currentSection, lang, onToggleLang }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -84,8 +85,8 @@ export default function Navbar({ currentSection, lang, onToggleLang }) {
           <div className="relative flex items-center group cursor-pointer" title="柯亭 - 目前接受專案委託 (Open for freelance)">
             <img
               alt="Profile avatar"
-              className="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60 transition-transform group-hover:scale-105"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiDTthK0xBlLDJOWeOxFctwj9q2ewKx896Dgs0LmWpKzmz3Du8C8ou3mi6tZIuAd34ep1rkmGMOg0qJaYCxjfuZYQTpYSO7C8aUrerXycxRLxfIk12jWPacLG-pLS5B0oBABR_ZCVsmrz_JXhAZVq_m6Gq_52AnZr8c8tuPpXOcu_AkgcYTyfwD04lSrC5CAsmqTWTvyhzP3jVRY14b3UqtUaLON5jNf6IMrQjNM8"
+              className="w-8 h-8 rounded-full object-cover object-[50%_20%] ring-2 ring-primary-container/60 transition-transform group-hover:scale-105"
+              src={avatarImg}
             />
             <span className="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-surface-container-lowest animate-pulse" />
           </div>

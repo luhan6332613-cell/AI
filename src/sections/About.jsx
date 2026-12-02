@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Download, CheckCircle, RefreshCw, MapPin, Mail, ArrowRight } from 'lucide-react';
+import avatarImg from '../assets/377732.jpg';
 
 export default function About({ onOpenLightbox }) {
   const [downloadStatus, setDownloadStatus] = useState('idle'); // 'idle' | 'loading' | 'success'
@@ -28,8 +29,7 @@ export default function About({ onOpenLightbox }) {
     }, 1000);
   };
 
-  const avatarUrl =
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuDiDTthK0xBlLDJOWeOxFctwj9q2ewKx896Dgs0LmWpKzmz3Du8C8ou3mi6tZIuAd34ep1rkmGMOg0qJaYCxjfuZYQTpYSO7C8aUrerXycxRLxfIk12jWPacLG-pLS5B0oBABR_ZCVsmrz_JXhAZVq_m6Gq_52AnZr8c8tuPpXOcu_AkgcYTyfwD04lSrC5CAsmqTWTvyhzP3jVRY14b3UqtUaLON5jNf6IMrQjNM8';
+  const avatarUrl = avatarImg;
 
   return (
     <section id="about" className="relative w-full overflow-hidden py-space-xl">
@@ -54,7 +54,7 @@ export default function About({ onOpenLightbox }) {
               >
                 <img
                   alt="柯亭 KO-Ting - Senior 2D Graphic Designer & Illustrator"
-                  className="w-full h-full object-cover rounded-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  className="w-full h-full object-cover object-[50%_20%] rounded-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   src={avatarUrl}
                 />
                 
